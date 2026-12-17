@@ -1,0 +1,7 @@
+.git
+.github
+node_modules
+*.log
+.env
+README.md
+server.test.js
